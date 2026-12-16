@@ -87,7 +87,7 @@
   .chart-container {
     position: relative;
     width: 100%;
-    height: 1196px;
+    height: 1040px;
   }
 
   /* ── フッター ── */
@@ -99,12 +99,12 @@
 <!-- ヘッダー -->
 <div class="page-header">
   <div class="page-title">🏢 Land CS チーム タスクダッシュボード</div>
-  <div class="page-subtitle">2026/12/15（火） — 全23名 / 44件のタスク</div>
+  <div class="page-subtitle">2026/12/16（水） — 全20名 / 42件のタスク</div>
   <div class="header-badges">
-    <span class="hbadge hbadge-red">期限切れ 9件</span>
-    <span class="hbadge hbadge-orange">今日〆切 5件</span>
-    <span class="hbadge hbadge-yellow">5日以内 11件</span>
-    <span class="hbadge hbadge-green">全23名・44件</span>
+    <span class="hbadge hbadge-red">期限切れ 11件</span>
+    <span class="hbadge hbadge-orange">今日〆切 0件</span>
+    <span class="hbadge hbadge-yellow">5日以内 14件</span>
+    <span class="hbadge hbadge-green">全20名・42件</span>
   </div>
 </div>
 
@@ -119,13 +119,13 @@
 <div id="tab1" class="tab-content active">
   <div class="tab1-heading">⚡ 今日・明日〆切タスク</div>
   <div style="margin-bottom:8px;">
-    <span class="section-label section-label-red">🔴 今日〆切<span class="section-count">5件</span></span>
-  </div>
-  <table class='ticket-table today-table'><thead><tr><th>担当者</th><th>タスク名</th><th>〆切日</th></tr></thead><tbody><tr><td>谷口</td><td>【STS】運営対応依頼：菅野予報士お休みに伴う臨時原稿(12月14、15日)</td><td class='due-today'>今日</td></tr><tr><td>hitoki</td><td>【NBN】コスト見積もり依頼：報道フロア移設作業　※社内打ち合わせ込</td><td class='due-today'>今日</td></tr><tr><td>hitoki</td><td>【ABC】コスト見積もり依頼：WF右下表スーパー作成(再)</td><td class='due-today'>今日</td></tr><tr><td>Shota Koizumi（koiz-s）</td><td>【khb】サービス終了依頼：夕方原稿サービス終了（11/30までの契約）</td><td class='due-today'>今日</td></tr><tr><td>kitazy</td><td>【XSAIケーブルテレビ佐伯】受注エントリー：WOLF-HD予備機1式</td><td class='due-today'>今日</td></tr></tbody></table>
-  <div style="margin-bottom:8px;">
-    <span class="section-label section-label-orange">🟠 明日〆切<span class="section-count">0件</span></span>
+    <span class="section-label section-label-red">🔴 今日〆切<span class="section-count">0件</span></span>
   </div>
   <p class='empty-msg'>🎉 ありません</p>
+  <div style="margin-bottom:8px;">
+    <span class="section-label section-label-orange">🟠 明日〆切<span class="section-count">3件</span></span>
+  </div>
+  <table class='ticket-table tomorrow-table'><thead><tr><th>担当者</th><th>タスク名</th><th>〆切日</th></tr></thead><tbody><tr><td>Shota Koizumi（koiz-s）</td><td>【khb】コスト見積もり依頼：緊急地震速報リプレイス（本見積）</td><td class='due-tomorrow'>1日後</td></tr><tr><td>muraka</td><td>【TVQ】コスト見積依頼：WINCS更新（29年4月）</td><td class='due-tomorrow'>1日後</td></tr><tr><td>okuda</td><td>【NHDM】見積書承認（SPOT）：NHK日本放送協会 災害・気象センター  気象枠および番組強化に向けた支援業務（2026年度）</td><td class='due-tomorrow'>1日後</td></tr></tbody></table>
 </div>
 
 <!-- タブ2: メンバー別タスク -->
@@ -137,48 +137,20 @@
     <button class="filter-btn" onclick="filterMembers('yellow',this)"><span class="filter-dot" style="background:#eab308;"></span>注意</button>
     <button class="filter-btn" onclick="filterMembers('green',this)"><span class="filter-dot" style="background:#22c55e;"></span>順調</button>
   </div>
-  <div class="member-count-text" id="member-count-text">23名を表示中（全23名）</div>
+  <div class="member-count-text" id="member-count-text">20名を表示中（全20名）</div>
   <div id="accordion-list">
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
           <div class="accordion-header" onclick="toggleAccordion(this)">
             <span class="signal-dot" style="background:#ef4444;"></span>
             <span class="signal-label" style="color:#ef4444;">緊急</span>
             <span class="member-name">谷口</span>
-            <span class="total-count">計5件</span>
-            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge today-badge'>今日1件</span><span class='count-badge soon-badge'>5日以内1件</span><span class='count-badge ok-badge'>余裕1件</span>
+            <span class="total-count">計4件</span>
+            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge soon-badge'>5日以内1件</span><span class='count-badge ok-badge'>余裕1件</span>
             <span class="chevron open">▼</span>
           </div>
           <div class="accordion-body" style="display:block;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【STS】運営対応依頼：菅野予報士お休みに伴う臨時原稿(12月14、15日)</td><td style='color:#ef4444;font-weight:bold;'>今日</td></tr><tr><td>【ABA】受注エントリー：緊急地震速報更新</td><td >3日後</td></tr><tr><td>【ABA】コスト算出依頼：WINCSシステム更新(超概算)</td><td style='color:#ef4444;font-weight:bold;'>4日超過</td></tr><tr><td>【AWA東阿波ケーブルテレビ】受注エントリー：WOLF納品</td><td style='color:#ef4444;font-weight:bold;'>4日超過</td></tr><tr><td>【NTV】データ配信停止作業依頼：NTV日本テレビ放送網 NNN系列データ放送向け 警報注意報（JMA注警報(nns-warn.csv）配信停止作業</td><td >10日後</td></tr></tbody></table>
-          </div>
-        </div>
-        <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
-          <div class="accordion-header" onclick="toggleAccordion(this)">
-            <span class="signal-dot" style="background:#ef4444;"></span>
-            <span class="signal-label" style="color:#ef4444;">緊急</span>
-            <span class="member-name">hattori</span>
-            <span class="total-count">計1件</span>
-            <span class='count-badge overdue-badge'>期限切れ1件</span>
-            <span class="chevron">▼</span>
-          </div>
-          <div class="accordion-body" style="display:none;">
-            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【KSB】再再コスト算出依頼：提供中のアプリ向けAPIをWeb向け（別ベンダー）に提供する場合のコスト算出依頼</td><td style='color:#ef4444;font-weight:bold;'>1日超過</td></tr></tbody></table>
-          </div>
-        </div>
-        <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
-          <div class="accordion-header" onclick="toggleAccordion(this)">
-            <span class="signal-dot" style="background:#ef4444;"></span>
-            <span class="signal-label" style="color:#ef4444;">緊急</span>
-            <span class="member-name">hitoki</span>
-            <span class="total-count">計4件</span>
-            <span class='count-badge overdue-badge'>期限切れ1件</span><span class='count-badge today-badge'>今日2件</span><span class='count-badge ok-badge'>余裕1件</span>
-            <span class="chevron">▼</span>
-          </div>
-          <div class="accordion-body" style="display:none;">
-            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【NBN】コスト見積もり依頼：報道フロア移設作業　※社内打ち合わせ込</td><td style='color:#ef4444;font-weight:bold;'>今日</td></tr><tr><td>【ABC】コスト見積もり依頼：WF右下表スーパー作成(再)</td><td style='color:#ef4444;font-weight:bold;'>今日</td></tr><tr><td>【ABC】コスト見積依頼：花粉ランク改修(モノメディア) ※再</td><td style='color:#ef4444;font-weight:bold;'>4日超過</td></tr><tr><td>【XKDM】その他：契約書が古いので新しい契約書で再締結</td><td >9日後</td></tr></tbody></table>
+            <tbody><tr><td>【STS】運営対応依頼：菅野予報士お休みに伴う臨時原稿(12月14、15日)</td><td style='color:#ef4444;font-weight:bold;'>1日超過</td></tr><tr><td>【ABA】受注エントリー：緊急地震速報更新</td><td >2日後</td></tr><tr><td>【ABA】コスト算出依頼：WINCSシステム更新(超概算)</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr><tr><td>【NTV】データ配信停止作業依頼：NTV日本テレビ放送網 NNN系列データ放送向け 警報注意報（JMA注警報(nns-warn.csv）配信停止作業</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
@@ -192,7 +164,21 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【HAB】運営対応依頼：予報士休暇に伴う原稿対応依頼（2026年12月9日）</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr><tr><td>【UHB】作業依頼：警報注意報シーンの表示優先順の変更</td><td >10日後</td></tr><tr><td>【MX・HOME】津波肩スーパー標準デザイン改善</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【HAB】運営対応依頼：予報士休暇に伴う原稿対応依頼（2026年12月9日）</td><td style='color:#ef4444;font-weight:bold;'>6日超過</td></tr><tr><td>【UHB】作業依頼：警報注意報シーンの表示優先順の変更</td><td >9日後</td></tr><tr><td>【MX・HOME】津波肩スーパー標準デザイン改善</td><td >9日後</td></tr></tbody></table>
+          </div>
+        </div>
+        <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="signal-dot" style="background:#ef4444;"></span>
+            <span class="signal-label" style="color:#ef4444;">緊急</span>
+            <span class="member-name">hitoki</span>
+            <span class="total-count">計3件</span>
+            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge ok-badge'>余裕1件</span>
+            <span class="chevron">▼</span>
+          </div>
+          <div class="accordion-body" style="display:none;">
+            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
+            <tbody><tr><td>【ABC】コスト見積もり依頼：WF右下表スーパー作成(再)</td><td style='color:#ef4444;font-weight:bold;'>1日超過</td></tr><tr><td>【ABC】コスト見積依頼：花粉ランク改修(モノメディア) ※再</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr><tr><td>【XKDM】その他：契約書が古いので新しい契約書で再締結</td><td >8日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
@@ -201,12 +187,12 @@
             <span class="signal-label" style="color:#ef4444;">緊急</span>
             <span class="member-name">Shota Koizumi（koiz-s）</span>
             <span class="total-count">計2件</span>
-            <span class='count-badge today-badge'>今日1件</span><span class='count-badge soon-badge'>5日以内1件</span>
+            <span class='count-badge overdue-badge'>期限切れ1件</span><span class='count-badge soon-badge'>5日以内1件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【khb】サービス終了依頼：夕方原稿サービス終了（11/30までの契約）</td><td style='color:#ef4444;font-weight:bold;'>今日</td></tr><tr><td>【khb】コスト見積もり依頼：緊急地震速報リプレイス（本見積）</td><td >2日後</td></tr></tbody></table>
+            <tbody><tr><td>【khb】サービス終了依頼：夕方原稿サービス終了（11/30までの契約）</td><td style='color:#ef4444;font-weight:bold;'>1日超過</td></tr><tr><td>【khb】コスト見積もり依頼：緊急地震速報リプレイス（本見積）</td><td style='color:#f97316;font-weight:bold;'>明日</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
@@ -220,7 +206,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【FVFM】It's NEWS・EV-ISアカウント発行依頼</td><td style='color:#ef4444;font-weight:bold;'>11日超過</td></tr></tbody></table>
+            <tbody><tr><td>【FVFM】It's NEWS・EV-ISアカウント発行依頼</td><td style='color:#ef4444;font-weight:bold;'>12日超過</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
@@ -228,13 +214,13 @@
             <span class="signal-dot" style="background:#ef4444;"></span>
             <span class="signal-label" style="color:#ef4444;">緊急</span>
             <span class="member-name">muraka</span>
-            <span class="total-count">計4件</span>
-            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge soon-badge'>5日以内1件</span><span class='count-badge ok-badge'>余裕1件</span>
+            <span class="total-count">計5件</span>
+            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge soon-badge'>5日以内2件</span><span class='count-badge ok-badge'>余裕1件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【KBC】見積書承認（TG）：WF4とL字向けの延長保守費用について</td><td style='color:#ef4444;font-weight:bold;'>4日超過</td></tr><tr><td>【NCC】コスト見積依頼：WINCS-TV（2029年度）</td><td >7日後</td></tr><tr><td>【TVQ】コスト見積依頼：WINCS更新（29年4月）</td><td >2日後</td></tr><tr><td>【NBC】受注エントリー：Wfb for BC（無償トライアル）</td><td style='color:#ef4444;font-weight:bold;'>4日超過</td></tr></tbody></table>
+            <tbody><tr><td>【KBC】見積書承認（TG）：WF4とL字向けの延長保守費用について</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr><tr><td>【NCC】コスト見積依頼：WINCS-TV（2029年度）</td><td >6日後</td></tr><tr><td>【UMK】コスト見積依頼：WINCS更新</td><td >2日後</td></tr><tr><td>【TVQ】コスト見積依頼：WINCS更新（29年4月）</td><td style='color:#f97316;font-weight:bold;'>明日</td></tr><tr><td>【NBC】受注エントリー：Wfb for BC（無償トライアル）</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
@@ -242,27 +228,13 @@
             <span class="signal-dot" style="background:#ef4444;"></span>
             <span class="signal-label" style="color:#ef4444;">緊急</span>
             <span class="member-name">kitazy</span>
-            <span class="total-count">計2件</span>
-            <span class='count-badge today-badge'>今日1件</span><span class='count-badge soon-badge'>5日以内1件</span>
+            <span class="total-count">計3件</span>
+            <span class='count-badge overdue-badge'>期限切れ2件</span><span class='count-badge soon-badge'>5日以内1件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【XTOQ】受注エントリー：XTOQ/イッツ・コミュニケーションズ（品川はイッツコムの映像を先方で分配）HD2式更新</td><td >5日後</td></tr><tr><td>【XSAIケーブルテレビ佐伯】受注エントリー：WOLF-HD予備機1式</td><td style='color:#ef4444;font-weight:bold;'>今日</td></tr></tbody></table>
-          </div>
-        </div>
-        <div class="accordion-card" data-signal="red" style="border-left:4px solid #ef4444;">
-          <div class="accordion-header" onclick="toggleAccordion(this)">
-            <span class="signal-dot" style="background:#ef4444;"></span>
-            <span class="signal-label" style="color:#ef4444;">緊急</span>
-            <span class="member-name">koba-t</span>
-            <span class="total-count">計1件</span>
-            <span class='count-badge overdue-badge'>期限切れ1件</span>
-            <span class="chevron">▼</span>
-          </div>
-          <div class="accordion-body" style="display:none;">
-            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【CX】受注エントリー：Wfb for BC（本契約）</td><td style='color:#ef4444;font-weight:bold;'>14日超過</td></tr></tbody></table>
+            <tbody><tr><td>【AWA東阿波ケーブルテレビ】受注エントリー：WOLF納品</td><td style='color:#ef4444;font-weight:bold;'>5日超過</td></tr><tr><td>【XTOQ】受注エントリー：XTOQ/イッツ・コミュニケーションズ（品川はイッツコムの映像を先方で分配）HD2式更新</td><td >4日後</td></tr><tr><td>【XSAIケーブルテレビ佐伯】受注エントリー：WOLF-HD予備機1式</td><td style='color:#ef4444;font-weight:bold;'>1日超過</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="yellow" style="border-left:4px solid #eab308;">
@@ -276,35 +248,49 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【CTC】コスト算出依頼：WF4/線状降水帯の直前予測・発生情報追加</td><td >3日後</td></tr><tr><td>【MX】コスト算出依頼：WF4/線状降水帯の直前予測・発生情報追加</td><td >3日後</td></tr><tr><td>【JRT】受注エントリー：2027年7月WINCS更新案件の受注エントリー</td><td >3日後</td></tr></tbody></table>
+            <tbody><tr><td>【CTC】コスト算出依頼：WF4/線状降水帯の直前予測・発生情報追加</td><td >2日後</td></tr><tr><td>【MX】コスト算出依頼：WF4/線状降水帯の直前予測・発生情報追加</td><td >2日後</td></tr><tr><td>【JRT】受注エントリー：2027年7月WINCS更新案件の受注エントリー</td><td >2日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
           <div class="accordion-header" onclick="toggleAccordion(this)">
             <span class="signal-dot" style="background:#22c55e;"></span>
             <span class="signal-label" style="color:#22c55e;">順調</span>
-            <span class="member-name">parankn</span>
-            <span class="total-count">計1件</span>
-            <span class='count-badge ok-badge'>余裕1件</span>
+            <span class="member-name">okuda</span>
+            <span class="total-count">計2件</span>
+            <span class='count-badge soon-badge'>5日以内2件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【TVO】作業依頼：WINCS-TVの自動音声用コメントのレベル下げ</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【NHDM】見積書承認（SPOT）：NHK日本放送協会 災害・気象センター  気象枠および番組強化に向けた支援業務（2026年度）</td><td style='color:#f97316;font-weight:bold;'>明日</td></tr><tr><td>【TVAS】コスト見積り依頼：局システム向けMSMガイダンスデータ予報時間延長対応（再依頼）</td><td >2日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
           <div class="accordion-header" onclick="toggleAccordion(this)">
             <span class="signal-dot" style="background:#22c55e;"></span>
             <span class="signal-label" style="color:#22c55e;">順調</span>
-            <span class="member-name">moriyama</span>
+            <span class="member-name">koba-t</span>
             <span class="total-count">計1件</span>
             <span class='count-badge soon-badge'>5日以内1件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【TVAS】コスト見積り依頼：局システム向けMSMガイダンスデータ予報時間延長対応（再依頼）</td><td >3日後</td></tr></tbody></table>
+            <tbody><tr><td>【NHDM】サービス仕様書　作成・確認依頼</td><td >2日後</td></tr></tbody></table>
+          </div>
+        </div>
+        <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="signal-dot" style="background:#22c55e;"></span>
+            <span class="signal-label" style="color:#22c55e;">順調</span>
+            <span class="member-name">koyama</span>
+            <span class="total-count">計1件</span>
+            <span class='count-badge ok-badge'>余裕1件</span>
+            <span class="chevron">▼</span>
+          </div>
+          <div class="accordion-body" style="display:none;">
+            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
+            <tbody><tr><td>【TVO】作業依頼：WINCS-TVの自動音声用コメントのレベル下げ</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -313,12 +299,12 @@
             <span class="signal-label" style="color:#22c55e;">順調</span>
             <span class="member-name">kida-s</span>
             <span class="total-count">計3件</span>
-            <span class='count-badge ok-badge'>余裕3件</span>
+            <span class='count-badge soon-badge'>5日以内1件</span><span class='count-badge ok-badge'>余裕2件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【HAB】受注エントリー：ワンセグ向けデータ放送のBML差し替え対応</td><td >7日後</td></tr><tr><td>【HAB】受注エントリー：Wfb for BC（本契約）</td><td >6日後</td></tr><tr><td>【NST】受注エントリー：Wfb for BC（有償トライアル）</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【HAB】受注エントリー：ワンセグ向けデータ放送のBML差し替え対応</td><td >6日後</td></tr><tr><td>【HAB】受注エントリー：Wfb for BC（本契約）</td><td >5日後</td></tr><tr><td>【NST】受注エントリー：Wfb for BC（有償トライアル）</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -332,7 +318,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【ABCL】受注エントリー：おは祝2026年12月</td><td >14日後</td></tr></tbody></table>
+            <tbody><tr><td>【ABCL】受注エントリー：おは祝2026年12月</td><td >13日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -346,7 +332,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【QAB】受注エントリー：26年12月WINCS更新（金額修正）</td><td >8日後</td></tr></tbody></table>
+            <tbody><tr><td>【QAB】受注エントリー：26年12月WINCS更新（金額修正）</td><td >7日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -355,12 +341,12 @@
             <span class="signal-label" style="color:#22c55e;">順調</span>
             <span class="member-name">moriguchi</span>
             <span class="total-count">計1件</span>
-            <span class='count-badge ok-badge'>余裕1件</span>
+            <span class='count-badge soon-badge'>5日以内1件</span>
             <span class="chevron">▼</span>
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【TAM】受注エントリー：データ放送自治体情報改修費用（AAB）</td><td >6日後</td></tr></tbody></table>
+            <tbody><tr><td>【TAM】受注エントリー：データ放送自治体情報改修費用（AAB）</td><td >5日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -374,35 +360,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【KKB】運営対応依頼：浅川さん休暇のため原稿提供依頼（12/24）</td><td >8日後</td></tr><tr><td>【KTK】コスト見積依頼：周辺機材更新に向けたコスト算出</td><td >10日後</td></tr><tr><td>【KTK】コスト見積依頼：2029年1月WINCS更新に向けた超概算コストの算出</td><td >10日後</td></tr><tr><td>【WHVC】受注エントリー：2026年度システム更新（部分更新プラン）の受注エントリー</td><td >10日後</td></tr></tbody></table>
-          </div>
-        </div>
-        <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
-          <div class="accordion-header" onclick="toggleAccordion(this)">
-            <span class="signal-dot" style="background:#22c55e;"></span>
-            <span class="signal-label" style="color:#22c55e;">順調</span>
-            <span class="member-name">高森美枝</span>
-            <span class="total-count">計1件</span>
-            <span class='count-badge soon-badge'>5日以内1件</span>
-            <span class="chevron">▼</span>
-          </div>
-          <div class="accordion-body" style="display:none;">
-            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【UMK】コスト見積依頼：WINCS更新</td><td >3日後</td></tr></tbody></table>
-          </div>
-        </div>
-        <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
-          <div class="accordion-header" onclick="toggleAccordion(this)">
-            <span class="signal-dot" style="background:#22c55e;"></span>
-            <span class="signal-label" style="color:#22c55e;">順調</span>
-            <span class="member-name">matsub</span>
-            <span class="total-count">計1件</span>
-            <span class='count-badge soon-badge'>5日以内1件</span>
-            <span class="chevron">▼</span>
-          </div>
-          <div class="accordion-body" style="display:none;">
-            <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【SAY】コスト見積依頼：保守期限切れ周辺機材リプレイス</td><td >3日後</td></tr></tbody></table>
+            <tbody><tr><td>【KKB】運営対応依頼：浅川さん休暇のため原稿提供依頼（12/24）</td><td >7日後</td></tr><tr><td>【KTK】コスト見積依頼：周辺機材更新に向けたコスト算出</td><td >9日後</td></tr><tr><td>【KTK】コスト見積依頼：2029年1月WINCS更新に向けた超概算コストの算出</td><td >9日後</td></tr><tr><td>【WHVC】受注エントリー：2026年度システム更新（部分更新プラン）の受注エントリー</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -416,7 +374,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【KBC】受注エントリー：SX週間予報SPの新規作成と短期予報SPの改修</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【KBC】受注エントリー：SX週間予報SPの新規作成と短期予報SPの改修</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -430,7 +388,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【TNC】サービス終了エントリー：1seg向けモノメディア＆ポケベルRC</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【TNC】サービス終了エントリー：1seg向けモノメディア＆ポケベルRC</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -444,7 +402,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【GTV】サービス終了依頼：データ放送モノメディアデータ提供（ワンセグ向け）＆ 緊急情報メール配信サービス</td><td >10日後</td></tr></tbody></table>
+            <tbody><tr><td>【GTV】サービス終了依頼：データ放送モノメディアデータ提供（ワンセグ向け）＆ 緊急情報メール配信サービス</td><td >9日後</td></tr></tbody></table>
           </div>
         </div>
         <div class="accordion-card" data-signal="green" style="border-left:4px solid #22c55e;">
@@ -458,7 +416,7 @@
           </div>
           <div class="accordion-body" style="display:none;">
             <table class="ticket-table inner-table"><thead><tr><th>チケット名</th><th>〆切</th></tr></thead>
-            <tbody><tr><td>【KYT】受注エントリー：防災気象情報の体系整理</td><td >3日後</td></tr></tbody></table>
+            <tbody><tr><td>【KYT】受注エントリー：防災気象情報の体系整理</td><td >2日後</td></tr></tbody></table>
           </div>
         </div></div>
 </div>
@@ -509,12 +467,12 @@
   new Chart(ctx, {
     type: 'bar',
     data: {
-      labels: ["谷口", "hitoki", "muraka", "katsumata", "amayu", "登太陽", "kida-s", "Shota Koizumi（koiz-s）", "kitazy", "hattori", "aramaki", "koba-t", "parankn", "moriyama", "Miku Kanazawa", "ozawa", "moriguchi", "高森美枝", "matsub", "stoshi", "ikedam", "itoi", "yogawa"],
+      labels: ["muraka", "谷口", "katsumata", "amayu", "hitoki", "kitazy", "登太陽", "kida-s", "Shota Koizumi（koiz-s）", "okuda", "aramaki", "koba-t", "koyama", "Miku Kanazawa", "ozawa", "moriguchi", "stoshi", "ikedam", "itoi", "yogawa"],
       datasets: [
-        { label: '期限切れ', data: [2, 1, 2, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], backgroundColor: '#dc2626' },
-        { label: '今日〆切', data: [1, 2, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],   backgroundColor: '#f97316' },
-        { label: '5日以内',  data: [1, 0, 1, 0, 0, 3, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1],    backgroundColor: '#ca8a04' },
-        { label: '6日以上',  data: [1, 1, 1, 4, 2, 0, 3, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0],      backgroundColor: '#16a34a' },
+        { label: '期限切れ', data: [2, 2, 0, 1, 2, 2, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], backgroundColor: '#dc2626' },
+        { label: '今日〆切', data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],   backgroundColor: '#f97316' },
+        { label: '5日以内',  data: [2, 1, 0, 0, 0, 1, 3, 1, 1, 2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],    backgroundColor: '#ca8a04' },
+        { label: '6日以上',  data: [1, 1, 4, 2, 1, 0, 0, 2, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0],      backgroundColor: '#16a34a' },
       ],
     },
     options: {
